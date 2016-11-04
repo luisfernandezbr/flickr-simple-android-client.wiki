@@ -1,5 +1,3 @@
-Welcome to the flickr-simple-android-client wiki!
-
 Download photo URL
 https://www.flickr.com/services/api/misc.urls.html
 
