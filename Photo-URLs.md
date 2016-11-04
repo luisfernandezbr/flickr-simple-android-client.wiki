@@ -22,6 +22,7 @@ You can construct the url of a buddyicon once you know the user's NSID, icon ser
 If the icon server is greater than zero, the url takes the following format:
 
 http://farm{icon-farm}.staticflickr.com/{icon-server}/buddyicons/{nsid}_[s|m|l].jpg
+
 else the following url should be used:
 
 https://www.flickr.com/images/buddyicon.gif
